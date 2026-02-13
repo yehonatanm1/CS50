@@ -1,0 +1,43 @@
+sort1 uses: bubble sort
+
+How do you know?: fast on sorted, but kind of mid-slow on nonsorted list
+
+sort2 uses: merge
+
+How do you know?: very fast on reversed list because he just take the last nonsorted element end put him aftetr last sorted element - basicly in this scenario flip the list
+
+sort3 uses: selection
+
+How do you know?: stable along al the kind off the lists- part of his attributte
+
+reversed50000\
+sort1 5.196 user -mid
+sort2 0.09s user - super fast probably selection cause its just flip the arr from end to start [::-1]
+sort3 2.783s user -mid
+
+sorted50000
+sort 1 - 0.071user - fast - probably bubble -very fast on sorted
+sort2 - 0.047user - fast -
+sort3 - 2.71avg user - slow
+
+random50000\
+sort1 - 7.955user - slow
+sort2 - 0.042user - fast
+sort3 -  2.904user - slow
+
+
+
+2. Merge Sort
+
+עקרון: מחלק את המערך לחצאים, ממיין כל חצי וממזג חזרה.
+טוב ל: מערכים גדולים, מבטיח O(n log n), יציב (שומר על סדר זהה של ערכים שווים).
+פחות טוב ל: דורש זיכרון נוסף (O(n)).
+
+3. Bubble Sort
+
+עקרון: משווה זוגות סמוכים ומחליף אם בסדר לא נכון, חוזר שוב ושוב עד שהמערך ממויין.
+טוב ל: מאוד פשוט להבנה, מוודא שהמערך ממויין בסוף.
+פחות טוב ל: איטי מאוד למערכים גדולים (O(n²)), כמעט ולא בשימוש מעשי.
+1.bubble
+2.merge
+3.selection
